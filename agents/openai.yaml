@@ -1,0 +1,6 @@
+interface:
+  display_name: "陈少 · 微信双开（Mac）"
+  short_description: "检查 Mac 微信版本，创建、启动、更新或恢复第二个微信应用"
+  default_prompt: "请用 $chenshao-wechat-dual-mac 检查这台 Mac 的微信版本，复用或创建微信2，打开两个微信并告诉我何时扫码。"
+policy:
+  allow_implicit_invocation: true
